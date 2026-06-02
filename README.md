@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arquitectura Medallion sobre Datos SAP - Examen Práctico - Data Engineer
 
 **Autor: Willie García Aquino**
@@ -261,3 +262,7 @@ Para asegurar la comparabilidad de las ventas a nivel global, se integró una fu
 La integración de esta API resuelve el reto de negocio de consolidar estados financieros multimoneda. El uso de una estrategia de *Forward Fill* garantiza que el pipeline sea resiliente y que los cálculos financieros no se vean afectados por la falta de datos en fechas no hábiles, manteniendo la integridad referencial del 100%.
 
 ---
+=======
+# arquitectura_medallion_sap
+Este repositorio contiene la resolución técnica para el modelado y estandarización de datos provenientes de extracciones transaccionales y catálogos de SAP. El diseño del pipeline obedece a los principios de la Arquitectura Medallion (Bronze, Silver, Gold).
+>>>>>>> 19b25a846a3f422b126c9836357fc588e08f89be
